@@ -13,7 +13,10 @@ B2B exchange connecting demolition sites with builders and road contractors to r
 - Digital EPR Recycling Certificate
 
 ## Tools & Resources Used (Rule 2 Declaration)
+#For Building 
 - Google Sheets (Database)
 - Glide / Softr (No-code App Frontend)
 - Canva (Pitch Deck & Sample Certificate)
 - GitHub (Progress Tracking)
+- #For Research
+- 
