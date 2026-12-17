@@ -18,5 +18,5 @@ B2B exchange connecting demolition sites with builders and road contractors to r
 - Glide / Softr (No-code App Frontend)
 - Canva (Pitch Deck & Sample Certificate)
 - GitHub (Progress Tracking)
-- #For Research
+#For Research
 - 
